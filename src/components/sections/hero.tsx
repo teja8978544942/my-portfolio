@@ -17,12 +17,12 @@ const Hero = () => {
         </div>
         <div className="flex justify-center">
             <Image 
-                src="https://i.postimg.cc/qvZJFhgK/123.jpg"
-                alt="Tejeswar Nadisetti"
+                src="https://placehold.co/500x500.png"
+                alt="AI/ML representation"
                 width={500}
                 height={500}
                 className="rounded-full shadow-2xl shadow-primary/30 border-4 border-primary/50 object-cover aspect-square"
-                data-ai-hint="developer portrait"
+                data-ai-hint="ai ml"
             />
         </div>
       </div>
