@@ -10,6 +10,8 @@ const PythonIcon = (props: React.SVGProps<SVGSVGElement>) => (
 
 const skills = [
   { name: "AI", icon: <BrainCircuit className="h-5 w-5" /> },
+  { name: "ML", icon: <Cpu className="h-5 w-5" /> },
+  { name: "Prompt Engineering", icon: <Terminal className="h-5 w-5" /> },
   { name: "Data Visualization", icon: <BarChart3 className="h-5 w-5" /> },
   { name: "Python", icon: <PythonIcon className="h-5 w-5 fill-current" /> },
   { name: "Data Analysis", icon: <Database className="h-5 w-5" /> },
