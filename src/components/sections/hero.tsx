@@ -9,7 +9,7 @@ const Hero = () => {
             Tejeswar Nadisetti
           </h1>
           <p className="mt-4 text-xl md:text-2xl text-primary font-medium drop-shadow-[0_0_10px_hsl(var(--primary))]">
-            Aspiring Software Engineer
+            AI/ML Engineer
           </p>
           <p className="mt-6 text-lg text-muted-foreground max-w-xl mx-auto lg:mx-0">
             Detail-oriented and innovative software developer specializing in scalable, efficient solutions.
