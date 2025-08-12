@@ -1,17 +1,17 @@
 const education = [
   {
     institution: "Aditya Institute of Technology & Management, Tekkali",
-    period: "2021 - Present",
+    period: "2022 - Present",
     degree: "Bachelor of Technology in CSE",
   },
   {
     institution: "Sri Chaitanya Junior College, Anakapalli",
-    period: "2019 - 2021",
+    period: "2020 - 2022",
     degree: "Intermediate Education",
   },
   {
     institution: "D.A.V. Public School, Anakapalli",
-    period: "2019",
+    period: "2020",
     degree: "High School",
   },
 ];
