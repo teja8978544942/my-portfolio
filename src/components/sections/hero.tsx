@@ -1,4 +1,4 @@
-import AIIntroGenerator from "@/components/ai-intro-generator";
+import Image from "next/image";
 
 const Hero = () => {
   return (
@@ -9,14 +9,21 @@ const Hero = () => {
             Tejeswar Nadisetti
           </h1>
           <p className="mt-4 text-xl md:text-2xl text-primary font-medium drop-shadow-[0_0_10px_hsl(var(--primary))]">
-            Aspiring AI/ML Engineer
+            Aspiring Software Engineer
           </p>
           <p className="mt-6 text-lg text-muted-foreground max-w-xl mx-auto lg:mx-0">
             Detail-oriented and innovative software developer specializing in scalable, efficient solutions.
           </p>
         </div>
-        <div>
-          <AIIntroGenerator />
+        <div className="flex justify-center">
+            <Image 
+                src="https://placehold.co/500x500.png"
+                alt="Tejeswar Nadisetti"
+                width={500}
+                height={500}
+                className="rounded-full shadow-2xl shadow-primary/30 border-4 border-primary/50 object-cover"
+                data-ai-hint="developer portrait"
+            />
         </div>
       </div>
     </section>
