@@ -17,7 +17,7 @@ const Hero = () => {
         </div>
         <div className="flex justify-center">
             <Image 
-                src="https://placehold.co/500x500.png"
+                src="/images/profile.jpg"
                 alt="Tejeswar Nadisetti"
                 width={500}
                 height={500}
