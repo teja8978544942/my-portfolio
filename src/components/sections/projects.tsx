@@ -1,0 +1,58 @@
+import { Card, CardHeader, CardTitle, CardDescription, CardContent, CardFooter } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import { ExternalLink } from "lucide-react";
+
+const projects = [
+  {
+    title: "3D E-commerce Website",
+    description: "Modern e-commerce front-end with interactive 3D models to enhance user engagement.",
+    url: "https://risk-it-e-3d-website.vercel.app",
+    embedUrl: "https://risk-it-e-3d-website.vercel.app"
+  },
+  {
+    title: "Forecast Analysis of Store",
+    description: "Data-driven sales forecasting app built with Python and Streamlit, embedded for an interactive demo.",
+    url: "https://teja8978544942-store-site-app-kumlnu.streamlit.app/?embed=true",
+    embedUrl: "https://teja8978544942-store-site-app-kumlnu.streamlit.app/?embed=true"
+  }
+];
+
+const Projects = () => {
+  return (
+    <section id="projects" className="py-20 bg-background/50">
+      <div className="container">
+        <h2 className="text-3xl font-bold text-center mb-12 font-headline text-primary drop-shadow-[0_0_8px_hsl(var(--primary))]">Projects</h2>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          {projects.map((project) => (
+            <Card key={project.title} className="flex flex-col bg-card/70 backdrop-blur-sm border-border/50 hover:border-primary/50 transition-all duration-300 hover:shadow-xl hover:shadow-primary/10">
+              <CardHeader>
+                <CardTitle>{project.title}</CardTitle>
+                <CardDescription>{project.description}</CardDescription>
+              </CardHeader>
+              <CardContent className="flex-grow">
+                <div className="aspect-video w-full bg-muted rounded-md overflow-hidden border">
+                  <iframe
+                    src={project.embedUrl}
+                    className="w-full h-full"
+                    title={project.title}
+                    loading="lazy"
+                    allowFullScreen
+                  />
+                </div>
+              </CardContent>
+              <CardFooter>
+                <Button asChild variant="outline">
+                  <a href={project.url} target="_blank" rel="noopener noreferrer">
+                    View Live Site <ExternalLink className="ml-2 h-4 w-4" />
+                  </a>
+                </Button>
+              </CardFooter>
+            </Card>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default Projects;

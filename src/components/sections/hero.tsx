@@ -1,0 +1,26 @@
+import AIIntroGenerator from "@/components/ai-intro-generator";
+
+const Hero = () => {
+  return (
+    <section id="hero" className="relative min-h-[calc(100vh-4rem)] flex items-center justify-center py-20">
+      <div className="container grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div className="text-center lg:text-left">
+          <h1 className="font-headline text-5xl md:text-7xl font-bold bg-clip-text text-transparent bg-gradient-to-b from-neutral-50 to-neutral-400">
+            Tejeswar Nadisetti
+          </h1>
+          <p className="mt-4 text-xl md:text-2xl text-primary font-medium drop-shadow-[0_0_10px_hsl(var(--primary))]">
+            Aspiring AI/ML Engineer
+          </p>
+          <p className="mt-6 text-lg text-muted-foreground max-w-xl mx-auto lg:mx-0">
+            Detail-oriented and innovative software developer specializing in scalable, efficient solutions.
+          </p>
+        </div>
+        <div>
+          <AIIntroGenerator />
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default Hero;
