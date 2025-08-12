@@ -5,7 +5,7 @@ const certifications = [
   { name: "GenAI Data Analytics", issuer: "TATA Forage" },
   { name: "Intro to AI", issuer: "Applied Technology" },
   { name: "Foundations of Prompt Engineering", issuer: "AWS" },
-  { name: "Data Analysis", issuer: "APSSDC" },
+  { name: "Data Analysis using Python", issuer: "APSSDC" },
   { name: "AI-ML Virtual Internship", issuer: "AICTE" },
   { name: "AI for Beginners", issuer: "HP LIFE" },
   { name: "AI and Career Empowerment", issuer: "University of Maryland Robert H. Smith School of Business" },
