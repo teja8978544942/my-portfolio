@@ -6,7 +6,7 @@ const certifications = [
   { name: "Intro to AI", issuer: "Applied Technology" },
   { name: "Foundations of Prompt Engineering", issuer: "AWS" },
   { name: "Data Analysis", issuer: "APSSDC" },
-  { name: "AI-ML Internship", issuer: "AICTE" },
+  { name: "AI-ML Virtual Internship", issuer: "AICTE" },
   { name: "AI for Beginners", issuer: "HP LIFE" },
 ];
 
