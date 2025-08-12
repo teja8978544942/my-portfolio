@@ -12,7 +12,7 @@ const Hero = () => {
             AI/ML Engineer
           </p>
           <p className="mt-6 text-lg text-muted-foreground max-w-xl mx-auto lg:mx-0">
-            Detail-oriented and innovative software developer specializing in scalable, efficient solutions.
+            Aspiring AI/ML Engineer with a passion for building intelligent systems and solving complex problems.
           </p>
         </div>
         <div className="flex justify-center">
