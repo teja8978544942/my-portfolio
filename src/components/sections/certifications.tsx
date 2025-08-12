@@ -8,6 +8,7 @@ const certifications = [
   { name: "Data Analysis", issuer: "APSSDC" },
   { name: "AI-ML Virtual Internship", issuer: "AICTE" },
   { name: "AI for Beginners", issuer: "HP LIFE" },
+  { name: "AI and Career Empowerment", issuer: "University of Maryland Robert H. Smith School of Business" },
 ];
 
 const Certifications = () => {
