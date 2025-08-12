@@ -4,7 +4,7 @@ import { Award } from "lucide-react";
 const certifications = [
   { name: "GenAI Data Analytics", issuer: "TATA Forage" },
   { name: "Intro to AI", issuer: "Applied Technology" },
-  { name: "Foundations of Prompt Engineering", issuer: "AWS" },
+  { name: "Foundations of Prompt Engineering", issuer: "AWS Training & Certification" },
   { name: "Data Analysis using Python", issuer: "APSSDC" },
   { name: "AI-ML Virtual Internship", issuer: "AICTE" },
   { name: "AI for Beginners", issuer: "HP LIFE" },
