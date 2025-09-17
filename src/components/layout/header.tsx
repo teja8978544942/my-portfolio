@@ -27,7 +27,7 @@ const Header = () => {
           ))}
         </nav>
         <Button asChild>
-          <a href="https://drive.google.com/uc?export=download&id=1UmSA9ycozgQeVj8UjmvGmoCCgPiT-z5o" download="Tejeswar_Nadisetti_Resume.pdf">
+          <a href="https://drive.google.com/file/d/1nsLV0Yn_fJVky0nmyqEeOgxHlglexLYi/view?usp=sharing" download="Tejeswar_Nadisetti_Resume.pdf">
             <Download className="mr-2 h-4 w-4" />
             Download Resume
           </a>
