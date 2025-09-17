@@ -24,8 +24,6 @@ const projects = [
     url: null,
     embedUrl: null,
     githubUrl: "https://github.com/teja8978544942/loan-default-prediction",
-    imageUrl: "https://picsum.photos/seed/loan/600/400",
-    imageHint: "finance banking",
   },
   {
     title: "Telco Customer Churn Analysis",
@@ -33,8 +31,6 @@ const projects = [
     url: null,
     embedUrl: null,
     githubUrl: "https://github.com/teja8978544942/telco-customer-churn-analysis",
-    imageUrl: "https://picsum.photos/seed/churn/600/400",
-    imageHint: "data analysis",
   },
 ];
 
