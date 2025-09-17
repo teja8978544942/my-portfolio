@@ -46,33 +46,31 @@ const Projects = () => {
                 <CardTitle>{project.title}</CardTitle>
                 <CardDescription>{project.description}</CardDescription>
               </CardHeader>
-              <CardContent className="flex-grow">
-                <div className="aspect-video w-full bg-muted rounded-md overflow-hidden border">
-                  {project.embedUrl ? (
-                    <iframe
-                      src={project.embedUrl}
-                      className="w-full h-full"
-                      title={project.title}
-                      loading="lazy"
-                      allowFullScreen
-                    />
-                  ) : project.imageUrl ? (
-                    <Image 
-                      src={project.imageUrl}
-                      alt={project.title}
-                      width={600}
-                      height={400}
-                      className="w-full h-full object-cover"
-                      data-ai-hint={project.imageHint}
-                    />
-                  ) : (
-                    <div className="w-full h-full bg-muted flex items-center justify-center text-muted-foreground">
-                      No preview available
-                    </div>
-                  )}
-                </div>
-              </CardContent>
-              <CardFooter className="gap-4">
+              {(project.embedUrl || project.imageUrl) && (
+                <CardContent className="flex-grow">
+                  <div className="aspect-video w-full bg-muted rounded-md overflow-hidden border">
+                    {project.embedUrl ? (
+                      <iframe
+                        src={project.embedUrl}
+                        className="w-full h-full"
+                        title={project.title}
+                        loading="lazy"
+                        allowFullScreen
+                      />
+                    ) : project.imageUrl ? (
+                      <Image 
+                        src={project.imageUrl}
+                        alt={project.title}
+                        width={600}
+                        height={400}
+                        className="w-full h-full object-cover"
+                        data-ai-hint={project.imageHint}
+                      />
+                    ) : null}
+                  </div>
+                </CardContent>
+              )}
+              <CardFooter className="gap-4 mt-auto pt-4">
                 {project.url && (
                   <Button asChild variant="outline">
                     <a href={project.url} target="_blank" rel="noopener noreferrer">
